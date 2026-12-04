@@ -8,16 +8,24 @@
     <meta property="og:title" content="DZ Cyber Academy | أكاديمية الأمن السيبراني التطبيقي">
     <meta property="og:description" content="انتقل من النظري الجامعي إلى الممارسة الميدانية في الأمن السيبراني. سجل الآن مجاناً.">
     <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Fira+Code:wght@500;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg-dark: #0a0f1c;
-            --bg-card: #111827;
-            --bg-card-hover: #1a2333;
-            --primary: #00f0ff;
-            --secondary: #10b981;
-            --text-main: #f3f4f6;
-            --text-muted: #9ca3af;
-            --border-color: #1f2937;
+            /* مستوحاة من ألوان القصر/المنارة البحرية والزليج */
+            --bg-main: #f4f7fb;         /* أبيض عاجي مائل للأزرق الفاتح كجدران القصر */
+            --bg-surface: #ffffff;      /* سطح نقي للبطاقات */
+            --bg-surface-hover: #eef6f8;
+            --primary: #0b4fa2;         /* أزرق كوبالتي عميق من زخارف الزليج */
+            --primary-hover: #083b7a;
+            --secondary: #0d8a6a;       /* أخضر زمردي/بحري من قبة المنارة والزليج */
+            --accent-gold: #d99b16;     /* ذهبي دافئ مستوحى من الصخور ونقوش الفسيفساء */
+            --accent-cyan: #0e7c9d;     /* فيروزي متوسط لانعكاس البحر */
+            --text-main: #0f233c;       /* كحلي داكن واضح للقراءة */
+            --text-muted: #4b627a;      /* رمادي مزرق للنصوص الثانوية */
+            --border-color: #d6e2ee;    /* حدود ناعمة بلون الزليج الفاتح */
+            --footer-bg: #082447;       /* أزرق بحري عميق للتذييل */
         }
 
         * {
@@ -28,7 +36,7 @@
 
         body {
             font-family: 'Cairo', sans-serif;
-            background-color: var(--bg-dark);
+            background-color: var(--bg-main);
             color: var(--text-main);
             line-height: 1.7;
             overflow-x: hidden;
@@ -38,12 +46,14 @@
             font-family: 'Fira Code', monospace;
             direction: ltr;
             display: inline-block;
+            color: var(--primary);
+            font-weight: 600;
         }
 
         /* Header & Navbar */
         header {
-            background-color: rgba(10, 15, 28, 0.95);
-            border-bottom: 1px solid var(--border-color);
+            background-color: rgba(255, 255, 255, 0.94);
+            border-bottom: 2px solid var(--border-color);
             padding: 1rem 5%;
             position: sticky;
             top: 0;
@@ -52,6 +62,7 @@
             justify-content: space-between;
             align-items: center;
             backdrop-filter: blur(10px);
+            box-shadow: 0 4px 16px rgba(11, 79, 162, 0.06);
         }
 
         .logo {
@@ -65,14 +76,14 @@
         }
 
         .logo span {
-            color: var(--text-main);
+            color: var(--secondary);
         }
 
         nav a {
             color: var(--text-muted);
             text-decoration: none;
             margin-right: 1.5rem;
-            font-weight: 600;
+            font-weight: 700;
             transition: color 0.3s;
         }
 
@@ -84,15 +95,18 @@
         .hero {
             padding: 5rem 5% 4rem;
             text-align: center;
-            background: radial-gradient(circle at top, rgba(0, 240, 255, 0.08) 0%, transparent 60%);
+            background:
+                radial-gradient(circle at top right, rgba(14, 124, 157, 0.14) 0%, transparent 50%),
+                radial-gradient(circle at top left, rgba(13, 138, 106, 0.12) 0%, transparent 50%),
+                linear-gradient(180deg, #eaf3fa 0%, var(--bg-main) 100%);
             border-bottom: 1px solid var(--border-color);
         }
 
         .badge {
             display: inline-block;
-            background: rgba(16, 185, 129, 0.15);
+            background: rgba(13, 138, 106, 0.12);
             color: var(--secondary);
-            border: 1px solid rgba(16, 185, 129, 0.3);
+            border: 1px solid rgba(13, 138, 106, 0.35);
             padding: 0.35rem 1rem;
             border-radius: 50px;
             font-size: 0.9rem;
@@ -105,6 +119,7 @@
             font-weight: 900;
             margin-bottom: 1.2rem;
             line-height: 1.3;
+            color: var(--text-main);
         }
 
         .hero h1 span {
@@ -140,24 +155,24 @@
 
         .btn-primary {
             background-color: var(--primary);
-            color: #050811;
-            box-shadow: 0 0 20px rgba(0, 240, 255, 0.3);
+            color: #ffffff;
+            box-shadow: 0 6px 20px rgba(11, 79, 162, 0.25);
         }
 
         .btn-primary:hover {
-            background-color: #33f3ff;
+            background-color: var(--primary-hover);
             transform: translateY(-2px);
         }
 
         .btn-outline {
-            background-color: transparent;
-            color: var(--text-main);
-            border: 1px solid var(--border-color);
+            background-color: var(--bg-surface);
+            color: var(--primary);
+            border: 1.5px solid var(--accent-cyan);
         }
 
         .btn-outline:hover {
             border-color: var(--primary);
-            color: var(--primary);
+            background-color: var(--bg-surface-hover);
         }
 
         /* Section Styling */
@@ -176,6 +191,7 @@
             font-size: 2rem;
             font-weight: 800;
             margin-bottom: 0.5rem;
+            color: var(--primary);
         }
 
         .section-title p {
@@ -190,17 +206,28 @@
         }
 
         .card {
-            background-color: var(--bg-card);
+            background-color: var(--bg-surface);
             border: 1px solid var(--border-color);
+            border-top: 4px solid var(--accent-cyan);
             border-radius: 12px;
             padding: 2rem;
-            transition: transform 0.3s, border-color 0.3s;
+            transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 14px rgba(15, 35, 60, 0.04);
+        }
+
+        .card:nth-child(2) {
+            border-top-color: var(--primary);
+        }
+
+        .card:nth-child(3) {
+            border-top-color: var(--secondary);
         }
 
         .card:hover {
             transform: translateY(-5px);
-            border-color: rgba(0, 240, 255, 0.4);
-            background-color: var(--bg-card-hover);
+            border-color: var(--primary);
+            background-color: var(--bg-surface-hover);
+            box-shadow: 0 10px 24px rgba(11, 79, 162, 0.1);
         }
 
         .card-icon {
@@ -228,9 +255,9 @@
         }
 
         .module-item {
-            background-color: var(--bg-card);
+            background-color: var(--bg-surface);
             border: 1px solid var(--border-color);
-            border-right: 4px solid var(--secondary);
+            border-right: 5px solid var(--secondary);
             border-radius: 10px;
             padding: 1.5rem 2rem;
             display: flex;
@@ -238,7 +265,8 @@
             align-items: center;
             flex-wrap: wrap;
             gap: 1rem;
-            transition: transform 0.25s, border-color 0.25s, background-color 0.25s;
+            transition: transform 0.25s, border-color 0.25s, background-color 0.25s, box-shadow 0.25s;
+            box-shadow: 0 3px 10px rgba(15, 35, 60, 0.03);
         }
 
         .module-info h3 {
@@ -253,12 +281,13 @@
         }
 
         .module-tag {
-            background: rgba(0, 240, 255, 0.1);
+            background: rgba(11, 79, 162, 0.09);
             color: var(--primary);
-            padding: 0.3rem 0.8rem;
+            border: 1px solid rgba(11, 79, 162, 0.2);
+            padding: 0.35rem 0.85rem;
             border-radius: 6px;
             font-size: 0.85rem;
-            font-weight: 600;
+            font-weight: 700;
             text-decoration: none;
         }
 
@@ -270,25 +299,29 @@
 
         .module-link-card:hover {
             transform: translateY(-3px);
-            border-color: rgba(0, 240, 255, 0.5);
-            background-color: var(--bg-card-hover);
+            border-color: var(--accent-cyan);
+            background-color: var(--bg-surface-hover);
+            box-shadow: 0 8px 20px rgba(11, 79, 162, 0.09);
         }
 
         .module-link-card .module-tag {
-            background: rgba(16, 185, 129, 0.15);
+            background: rgba(13, 138, 106, 0.12);
             color: var(--secondary);
+            border-color: rgba(13, 138, 106, 0.28);
         }
 
         /* Instructor Box */
         .instructor-box {
-            background: linear-gradient(135deg, #111827 0%, #0d1526 100%);
+            background: linear-gradient(135deg, #ffffff 0%, #ebf4fa 100%);
             border: 1px solid var(--border-color);
+            border-right: 5px solid var(--accent-gold);
             border-radius: 16px;
             padding: 2.5rem;
             display: flex;
             align-items: center;
             gap: 2rem;
             flex-wrap: wrap;
+            box-shadow: 0 6px 22px rgba(11, 79, 162, 0.07);
         }
 
         .instructor-text {
@@ -322,7 +355,7 @@
             text-decoration: none;
             transition: all 0.25s ease;
             border: 1px solid var(--border-color);
-            background-color: rgba(255, 255, 255, 0.03);
+            background-color: var(--bg-surface);
             color: var(--text-main);
             display: inline-flex;
             align-items: center;
@@ -332,25 +365,26 @@
         .cred-btn:hover {
             border-color: var(--primary);
             color: var(--primary);
-            background-color: rgba(0, 240, 255, 0.08);
+            background-color: var(--bg-surface-hover);
         }
 
         .cred-btn.portfolio {
-            border-color: rgba(16, 185, 129, 0.4);
+            border-color: rgba(13, 138, 106, 0.45);
+            background-color: rgba(13, 138, 106, 0.08);
             color: var(--secondary);
         }
 
         .cred-btn.portfolio:hover {
-            background-color: rgba(16, 185, 129, 0.12);
+            background-color: rgba(13, 138, 106, 0.16);
         }
 
         /* Footer */
         footer {
-            background-color: #060913;
-            border-top: 1px solid var(--border-color);
+            background-color: var(--footer-bg);
+            border-top: 3px solid var(--secondary);
             padding: 2.5rem 5%;
             text-align: center;
-            color: var(--text-muted);
+            color: #c8daee;
             font-size: 0.95rem;
         }
 
@@ -363,12 +397,13 @@
         }
 
         .social-links a {
-            color: var(--primary);
+            color: #67e8f9;
             text-decoration: none;
             font-weight: 600;
         }
 
         .social-links a:hover {
+            color: #ffffff;
             text-decoration: underline;
         }
 
@@ -477,13 +512,13 @@
             </a>
 
             <a href="cisco-netsec-100.html" class="module-item module-link-card">
-    <div class="module-info">
-        <h3>مرجع Cisco • بنك الـ 100 تعريف لإعدادات الشبكات وأمنها</h3>
-        <p>مكتبة تفاعلية تضم 100 مصطلح وتعريف عملي حول التوجيه، التبديل، ACLs، NAT/PAT، VLANs، VPN، وAAA بأسلوب Cisco مع التفسير بالعربية.</p>
-    </div>
-    <span class="module-tag">فتح مرجع Cisco التفاعلي ◀</span>
-</a>
-            
+                <div class="module-info">
+                    <h3>مرجع Cisco • بنك الـ 100 تعريف لإعدادات الشبكات وأمنها</h3>
+                    <p>مكتبة تفاعلية تضم 100 مصطلح وتعريف عملي حول التوجيه، التبديل، ACLs، NAT/PAT، VLANs، VPN، وAAA بأسلوب Cisco مع التفسير بالعربية.</p>
+                </div>
+                <span class="module-tag">فتح مرجع Cisco التفاعلي ◀</span>
+            </a>
+
             <a href="microsoft-cs-100.html" class="module-item module-link-card">
                 <div class="module-info">
                     <h3>مرجع Microsoft • بنك الـ 100 تعريف لأساسيات علم الحاسوب</h3>
