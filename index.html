@@ -8,24 +8,25 @@
     <meta property="og:title" content="DZ Cyber Academy | أكاديمية الأمن السيبراني التطبيقي">
     <meta property="og:description" content="انتقل من النظري الجامعي إلى الممارسة الميدانية في الأمن السيبراني. سجل الآن مجاناً.">
     <meta property="og:type" content="website">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0f172a">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Fira+Code:wght@500;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            /* مستوحاة من ألوان القصر/المنارة البحرية والزليج */
-            --bg-main: #f4f7fb;         /* أبيض عاجي مائل للأزرق الفاتح كجدران القصر */
-            --bg-surface: #ffffff;      /* سطح نقي للبطاقات */
+            --bg-main: #f4f7fb;
+            --bg-surface: #ffffff;
             --bg-surface-hover: #eef6f8;
-            --primary: #0b4fa2;         /* أزرق كوبالتي عميق من زخارف الزليج */
+            --primary: #0b4fa2;
             --primary-hover: #083b7a;
-            --secondary: #0d8a6a;       /* أخضر زمردي/بحري من قبة المنارة والزليج */
-            --accent-gold: #d99b16;     /* ذهبي دافئ مستوحى من الصخور ونقوش الفسيفساء */
-            --accent-cyan: #0e7c9d;     /* فيروزي متوسط لانعكاس البحر */
-            --text-main: #0f233c;       /* كحلي داكن واضح للقراءة */
-            --text-muted: #4b627a;      /* رمادي مزرق للنصوص الثانوية */
-            --border-color: #d6e2ee;    /* حدود ناعمة بلون الزليج الفاتح */
-            --footer-bg: #082447;       /* أزرق بحري عميق للتذييل */
+            --secondary: #0d8a6a;
+            --accent-gold: #d99b16;
+            --accent-cyan: #0e7c9d;
+            --text-main: #0f233c;
+            --text-muted: #4b627a;
+            --border-color: #d6e2ee;
+            --footer-bg: #082447;
         }
 
         * {
@@ -50,7 +51,6 @@
             font-weight: 600;
         }
 
-        /* Header & Navbar */
         header {
             background-color: rgba(255, 255, 255, 0.94);
             border-bottom: 2px solid var(--border-color);
@@ -91,7 +91,6 @@
             color: var(--primary);
         }
 
-        /* Hero Section */
         .hero {
             padding: 5rem 5% 4rem;
             text-align: center;
@@ -151,6 +150,8 @@
             display: inline-flex;
             align-items: center;
             gap: 8px;
+            border: none;
+            font-family: 'Cairo', sans-serif;
         }
 
         .btn-primary {
@@ -175,7 +176,6 @@
             background-color: var(--bg-surface-hover);
         }
 
-        /* Section Styling */
         section {
             padding: 4.5rem 5%;
             max-width: 1200px;
@@ -198,7 +198,6 @@
             color: var(--text-muted);
         }
 
-        /* How it works (System) */
         .grid-3 {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -247,7 +246,6 @@
             font-size: 0.98rem;
         }
 
-        /* Curriculum Section */
         .module-list {
             display: flex;
             flex-direction: column;
@@ -310,7 +308,6 @@
             border-color: rgba(13, 138, 106, 0.28);
         }
 
-        /* Instructor Box */
         .instructor-box {
             background: linear-gradient(135deg, #ffffff 0%, #ebf4fa 100%);
             border: 1px solid var(--border-color);
@@ -378,7 +375,6 @@
             background-color: rgba(13, 138, 106, 0.16);
         }
 
-        /* Footer */
         footer {
             background-color: var(--footer-bg);
             border-top: 3px solid var(--secondary);
@@ -415,7 +411,6 @@
 </head>
 <body>
 
-    <!-- الشريط العلوي -->
     <header>
         <a href="#" class="logo">🛡️ <span>DZ Cyber</span> Academy</a>
         <nav>
@@ -426,7 +421,6 @@
         </nav>
     </header>
 
-    <!-- الواجهة الرئيسية -->
     <div class="hero">
         <div class="badge">🇩🇿 موجه لطلبة الجامعات والمهتمين بالأمن السيبراني في الجزائر</div>
         <h1>انتقل من النظري الجامعي إلى <br><span>الممارسة الميدانية في الأمن السيبراني</span></h1>
@@ -437,13 +431,15 @@
             <a href="https://forms.gle/cT82v5J5jRGQ9rSr6" target="_blank" class="btn btn-primary">
                 🚀 سجل في الدفعة الحالية (مجاناً)
             </a>
+            <button type="button" onclick="window.DZCyberProGate && window.DZCyberProGate.openModal()" class="btn btn-outline">
+                🔑 تفعيل الاشتراك الكامل (21–100)
+            </button>
             <a href="https://t.me/CYBERACDEMY" target="_blank" class="btn btn-outline">
                 📲 قناة الدروس على تيليجرام
             </a>
         </div>
     </div>
 
-    <!-- نظام الدراسة -->
     <section id="system">
         <div class="section-title">
             <h2>كيف ندرس في الأكاديمية؟</h2>
@@ -468,11 +464,10 @@
         </div>
     </section>
 
-    <!-- المسار التعليمي -->
     <section id="curriculum">
         <div class="section-title">
             <h2>برنامج التكوين التطبيقي</h2>
-            <p>وحدات تدريبية متدرجة تؤهلك لفهم البنية التحتية وحمايتها</p>
+            <p>أول 20 عنصراً مفتوحة مجاناً في كل بنك، والباقي (21–100) يفتح بكود تفعيل عبر BaridiMob / CCP</p>
         </div>
         <div class="module-list">
             <div class="module-item">
@@ -508,7 +503,7 @@
                     <h3>مرجع الأمن السيبراني • بنك الـ 100 تعريف الأساسي (ISC2 CC)</h3>
                     <p>مكتبة تفاعلية تضم 100 مصطلح وتعريف رسمي بالإنجليزية مع التفسير المنطقي والعملي بالعربية، مزودة ببحث فوري وتصنيف حسب مجالات الاختبار.</p>
                 </div>
-                <span class="module-tag">فتح المرجع التفاعلي الآن ◀</span>
+                <span class="module-tag">20 مجانية • الباقي مدفوع ◀</span>
             </a>
 
             <a href="cisco-netsec-100.html" class="module-item module-link-card">
@@ -516,7 +511,7 @@
                     <h3>مرجع Cisco • بنك الـ 100 تعريف لإعدادات الشبكات وأمنها</h3>
                     <p>مكتبة تفاعلية تضم 100 مصطلح وتعريف عملي حول التوجيه، التبديل، ACLs، NAT/PAT، VLANs، VPN، وAAA بأسلوب Cisco مع التفسير بالعربية.</p>
                 </div>
-                <span class="module-tag">فتح مرجع Cisco التفاعلي ◀</span>
+                <span class="module-tag">20 مجانية • الباقي مدفوع ◀</span>
             </a>
 
             <a href="microsoft-cs-100.html" class="module-item module-link-card">
@@ -524,7 +519,7 @@
                     <h3>مرجع Microsoft • بنك الـ 100 تعريف لأساسيات علم الحاسوب</h3>
                     <p>مكتبة تفاعلية تضم 100 تعريف ومصطلح في أنظمة Windows، البرمجة وهياكل البيانات، الشبكات وقواعد البيانات، والأمن والهوية بأسلوب Microsoft مع التفسير بالعربية.</p>
                 </div>
-                <span class="module-tag">فتح مرجع Microsoft التفاعلي ◀</span>
+                <span class="module-tag">20 مجانية • الباقي مدفوع ◀</span>
             </a>
 
             <a href="microsoft-threats-100.html" class="module-item module-link-card">
@@ -532,54 +527,53 @@
                     <h3>مرجع Microsoft • بنك الـ 100 تعريف للتهديدات والهجمات السيبرانية</h3>
                     <p>مكتبة تفاعلية تضم 100 تعريف ومصطلح حول التهديدات، البرمجيات الخبيثة، التصيد، الهوية، السحابة، وثغرات الويب والاستجابة للحوادث بأسلوب Microsoft مع التفسير بالعربية.</p>
                 </div>
-                <span class="module-tag">فتح مرجع التهديدات التفاعلي ◀</span>
+                <span class="module-tag">20 مجانية • الباقي مدفوع ◀</span>
             </a>
             <a href="automotive-sec-100.html" class="module-item module-link-card">
                 <div class="module-info">
                     <h3>مرجع أمن المركبات • بنك الـ 100 تعريف لأمن السيارات والأنظمة المدمجة</h3>
                     <p>مكتبة تفاعلية تضم 100 تعريف ومصطلح حول بنية المركبة وشبكاتها، الحوكمة والمخاطر، التشفير والتحديثات الآمنة، والهوية والسحابة والعمليات الدفاعية مع التفسير بالعربية.</p>
                 </div>
-                <span class="module-tag">فتح مرجع أمن المركبات التفاعلي ◀</span>
+                <span class="module-tag">20 مجانية • الباقي مدفوع ◀</span>
             </a>
             <a href="attacks-history-100.html" class="module-item module-link-card">
                 <div class="module-info">
                     <h3>مرجع الهجمات العالمية • بنك الـ 100 أسلوب اختراق في 30 سنة (1996–2026)</h3>
                     <p>مكتبة تفاعلية تضم 100 أسلوب وتقنية هجومية من أبرز الحوادث والاختراقات العالمية خلال ثلاثين عاماً مع ربطها بالتفسير الدفاعي باللغة العربية.</p>
                 </div>
-                <span class="module-tag">فتح مرجع الهجمات التفاعلي ◀</span>
+                <span class="module-tag">20 مجانية • الباقي مدفوع ◀</span>
             </a>
             <a href="owasp-appsec-100.html" class="module-item module-link-card">
                 <div class="module-info">
                     <h3>مرجع أمن التطبيقات والمنصات • بنك الـ 100 تعريف (OWASP)</h3>
                     <p>مكتبة تفاعلية تضم 100 تعريف ومصطلح بأسلوب OWASP في التحكم بالوصول والمصادقة، الحقن والمدخلات، التشفير والإعدادات، والاختبار والهندسة الآمنة.</p>
                 </div>
-                <span class="module-tag">فتح مرجع OWASP التفاعلي ◀</span>
+                <span class="module-tag">20 مجانية • الباقي مدفوع ◀</span>
             </a>
             <a href="soc-reports-100.html" class="module-item module-link-card">
                 <div class="module-info">
                     <h3>بنك تقارير SOC Analyst • 100 سيناريو واقعي للفرز والتحقيق والاستجابة</h3>
                     <p>مرجع عملي يضم 100 نموذج لتقارير عمليات الأمن السيبراني (SOC) في البيئات الحقيقية عبر نقاط النهاية، الهويات والبريد، الشبكات، والسحابة والبيانات.</p>
                 </div>
-                <span class="module-tag">فتح بنك تقارير SOC التفاعلي ◀</span>
+                <span class="module-tag">20 مجانية • الباقي مدفوع ◀</span>
             </a>
             <a href="ms-td-pentest-100.html" class="module-item module-link-card">
                 <div class="module-info">
                     <h3>اختبار الاختراق ونمذجة التهديدات (Microsoft TD) • 100 خطوة عملية</h3>
                     <p>منهجية تفاعلية تضم 100 خطوة تربط مخططات تدفق البيانات وحدود الثقة وتصنيف التهديدات بأسلوب Microsoft TD مع خطوات التحقق والاختبار والمعالجة الدفاعية.</p>
                 </div>
-                <span class="module-tag">فتح مرجع Microsoft TD التفاعلي ◀</span>
+                <span class="module-tag">20 مجانية • الباقي مدفوع ◀</span>
             </a>
             <a href="opswat-icip-100.html" class="module-item module-link-card">
                 <div class="module-info">
                     <h3>بنك تعريفات OPSWAT ICIP • 100 مفهوم في حماية البنية التحتية الحيوية</h3>
                     <p>مرجع تفاعلي يضم 100 تعريف ومفهوم أساسي في حماية البنى التحتية الحيوية (CIP) والتقنيات التشغيلية (OT) وأمن الملفات والوصول والامتثال والعمليات.</p>
                 </div>
-                <span class="module-tag">فتح بنك OPSWAT ICIP التفاعلي ◀</span>
+                <span class="module-tag">20 مجانية • الباقي مدفوع ◀</span>
             </a>
         </div>
     </section>
 
-    <!-- عن المؤطر -->
     <section id="instructor">
         <div class="instructor-box">
             <div class="instructor-text">
@@ -605,7 +599,6 @@
         </div>
     </section>
 
-    <!-- التذييل -->
     <footer>
         <div class="social-links">
             <a href="https://mohamedyacineboucheteur-ui.github.io/mohamed.cyber" target="_blank">Portfolio</a>
@@ -617,14 +610,11 @@
         <p>© 2026 أكاديمية الأمن السيبراني التطبيقي — جميع الحقوق محفوظة</p>
     </footer>
 
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js');
+        }
+    </script>
+    <script src="pro-gate.js"></script>
 </body>
 </html>
-<head>
-    <link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#0f172a">
-    <script>
-  if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('sw.js');
-  }
-</script>
-    </body>
