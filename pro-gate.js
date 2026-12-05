@@ -3,13 +3,58 @@
   const STORAGE_UNLOCKED = "dz_cyber_pro_unlocked";
   const STORAGE_CODE = "dz_cyber_pro_code";
 
-  // ضع هنا أكواد التفعيل الخاصة بك (أحرف كبيرة بدون مسافات زائدة)
+  // قائمة من 50 كود تفعيل عشوائي وفريد (أحرف كبيرة بدون مسافات زائدة)
   const VALID_CODES = [
-    "DZCYBER-2026-001",
-    "DZCYBER-2026-002",
-    "DZCYBER-2026-003",
-    "DZCYBER-2026-004",
-    "DZCYBER-2026-005"
+    "DZCYBER-26-K9M4P",
+    "DZCYBER-26-R3X7W",
+    "DZCYBER-26-T8N2V",
+    "DZCYBER-26-H5Q9L",
+    "DZCYBER-26-B4J6Z",
+    "DZCYBER-26-M7C3Y",
+    "DZCYBER-26-F2W8D",
+    "DZCYBER-26-P6V4N",
+    "DZCYBER-26-X9R5K",
+    "DZCYBER-26-G3L7T",
+    "DZCYBER-26-W8H2M",
+    "DZCYBER-26-N4Z9Q",
+    "DZCYBER-26-J6B3F",
+    "DZCYBER-26-V5T8R",
+    "DZCYBER-26-Q2K7X",
+    "DZCYBER-26-L9P4C",
+    "DZCYBER-26-Z3M6W",
+    "DZCYBER-26-C7D2H",
+    "DZCYBER-26-Y4N8J",
+    "DZCYBER-26-D6F5V",
+    "DZCYBER-26-K2R9B",
+    "DZCYBER-26-T5X4L",
+    "DZCYBER-26-M8Q3P",
+    "DZCYBER-26-H9W6Z",
+    "DZCYBER-26-B7J2N",
+    "DZCYBER-26-R4C8K",
+    "DZCYBER-26-F6V3T",
+    "DZCYBER-26-P9L5M",
+    "DZCYBER-26-X3H7Q",
+    "DZCYBER-26-G8N4W",
+    "DZCYBER-26-W2Z6R",
+    "DZCYBER-26-N7B9D",
+    "DZCYBER-26-J5T3Y",
+    "DZCYBER-26-V8K4F",
+    "DZCYBER-26-Q6M2P",
+    "DZCYBER-26-L4X9H",
+    "DZCYBER-26-Z7C5N",
+    "DZCYBER-26-C9D3W",
+    "DZCYBER-26-Y2R8J",
+    "DZCYBER-26-D5F6K",
+    "DZCYBER-26-K8P4T",
+    "DZCYBER-26-T3N7Z",
+    "DZCYBER-26-M6W2B",
+    "DZCYBER-26-H4Q8R",
+    "DZCYBER-26-B9J5L",
+    "DZCYBER-26-R2V7X",
+    "DZCYBER-26-F8L3C",
+    "DZCYBER-26-P4M9Y",
+    "DZCYBER-26-X6K2D",
+    "DZCYBER-26-G5T8N"
   ];
 
   // بيانات الدفع والتواصل الخاصة بك
@@ -174,7 +219,7 @@
           <div><strong>بعد الدفع:</strong> أرسل وصل التحويل على الرقم <strong>${PAYMENT_INFO.contactPhone}</strong> أو تيليجرام لاستلام كود التفعيل الخاص بك.</div>
         </div>
         <label for="proCodeInput" style="font-weight:700;font-size:0.95rem;">أدخل كود التفعيل:</label>
-        <input type="text" id="proCodeInput" placeholder="مثال: DZCYBER-2026-001" />
+        <input type="text" id="proCodeInput" placeholder="مثال: DZCYBER-26-K9M4P" />
         <div class="pro-modal-actions">
           <button type="button" class="pro-btn-unlock" id="proSubmitCodeBtn">تفعيل الاشتراك الآن</button>
           <button type="button" class="pro-btn-close" id="proCloseModalBtn">إغلاق</button>
