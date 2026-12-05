@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.mohamedyacineboucheteur.cyberacademy",
-        "sha256_cert_fingerprints": ["9F:F2:F8:D6:82:85:37:D5:DD:E8:53:2A:54:C8:EF:48:A7:85:80:7A:EB:BE:9A:68:5D:0F:F4:87:D8:77:56:C0"]
-      }
-    }]
