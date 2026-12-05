@@ -1,0 +1,19 @@
+{
+  "name": "Cyber Desert Academy",
+  "short_name": "CyberAcademy",
+  "description": "أكاديمية الأمن السيبراني وبنوك المصطلحات والأسئلة التفاعلية",
+  "start_url": "/cyber-academy/index.html",
+  "scope": "/cyber-academy/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2092/2092663.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
